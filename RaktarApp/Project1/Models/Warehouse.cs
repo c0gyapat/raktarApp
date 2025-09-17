@@ -11,17 +11,17 @@ namespace Project1.Models
 
         private readonly int _id;
 
-        public string _name;
+        public readonly string _name;
 
-        public string _country;
+        public readonly string _country;
 
-        public string _region;
+        public readonly string _region;
 
-        public int _postCode;
+        public readonly int _postCode;
 
-        public string _city;
+        public readonly string _city;
 
-        public string _address;
+        public readonly string _address;
 
         public List<WarehouseItem> _items = new List<WarehouseItem>();
 
@@ -51,6 +51,39 @@ namespace Project1.Models
             _region = address["region"];
             _country = address["country"];
         }
+
+        public int Id => _id;
+        public string Name
+        {
+            get => _name; 
+            set => _name = value;
+        }
+
+        public string Country
+        {
+            get => _country;
+        }
+
+        public string Region
+        {
+            get => _region;
+        }
+
+        public int PostCode
+        {
+            get => _postCode;
+        }
+
+        public string City
+        {
+            get => _city;
+        }
+
+        public string Address
+        {
+            get => _address;
+        }
+
 
 
         public override string ToString()
