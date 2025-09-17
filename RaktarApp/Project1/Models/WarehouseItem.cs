@@ -33,5 +33,33 @@ namespace Project1.Models
             set => _quantity = value;
         }
 
+
+        public int SetQuantity(int quantity)
+        {
+
+            if(quantity < 0)
+            {
+                throw new ArgumentException("Quantity cannot be negative");
+            }
+
+            Quantity = quantity;
+            return _quantity;
+        }
+
+        public string SetString ( string name)
+        {
+            if(string.IsNullOrWhiteSpace(name))
+            {
+                throw new ArgumentException("Name cannot be empty");
+            }
+            Name = name;
+            return _name;
+        }
+
+        public override string ToString()
+        {
+            return $"ID: {_id}, Name: {_name}, Quantity: {_quantity}";
+        }
+
     }
 }
