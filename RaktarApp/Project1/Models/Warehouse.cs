@@ -8,10 +8,11 @@ namespace Project1.Models
 {
     internal class Warehouse
     {
+        private int _nextId = 1;
 
         private readonly int _id;
 
-        public readonly string _name;
+        private string _name;
 
         public readonly string _country;
 
@@ -25,11 +26,8 @@ namespace Project1.Models
 
         public List<WarehouseItem> _items = new List<WarehouseItem>();
 
-        public Warehouse(int id, string name, Dictionary<string, string> address)
+        public Warehouse(string name, Dictionary<string, string> address)
         {
-            if (id < 0) {
-                throw new ArgumentException("ID cannot be negative");
-            }
 
             if (string.IsNullOrWhiteSpace(name))
             {
@@ -43,7 +41,7 @@ namespace Project1.Models
 
             }
 
-            _id = id;
+            _id = _nextId++;
             _name = name;
             _address = address["address"];
             _city = address["city"];
@@ -83,8 +81,6 @@ namespace Project1.Models
         {
             get => _address;
         }
-
-
 
         public override string ToString()
         {

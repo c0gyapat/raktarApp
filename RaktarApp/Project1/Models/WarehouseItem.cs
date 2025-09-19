@@ -8,15 +8,24 @@ namespace Project1.Models
 {
     internal class WarehouseItem
     {
-
+        private int _nextId = 1;
         private readonly int _id;
         public string _name;
         public int _quantity;
 
 
-        public WarehouseItem(int id, string name, int quantity)
+        public WarehouseItem(string name, int quantity)
         {
-            _id = id;
+            if(string.IsNullOrWhiteSpace(name))
+            {
+                throw new ArgumentException("Name cannot be empty");
+            }
+            if(quantity < 0)
+            {
+                throw new ArgumentException("Quantity cannot be negative");
+            }
+
+            _id = _nextId++;
             _name = name;
             _quantity = quantity;
         }
@@ -46,7 +55,7 @@ namespace Project1.Models
             return _quantity;
         }
 
-        public string SetString ( string name)
+        public string SetName( string name)
         {
             if(string.IsNullOrWhiteSpace(name))
             {
