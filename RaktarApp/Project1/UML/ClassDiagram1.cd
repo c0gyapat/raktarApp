@@ -1,17 +1,24 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <ClassDiagram MajorVersion="1" MinorVersion="1">
   <Class Name="Project1.Models.Warehouse">
-    <Position X="3.25" Y="2" Width="1.5" />
+    <Position X="3.75" Y="1.25" Width="1.5" />
     <TypeIdentifier>
-      <HashCode>AAAAIAAAAAAAAAAAAABAAAAAAAAAAAAAAAAAAAAAAAA=</HashCode>
+      <HashCode>AAACIAACgAAAAAAMAEBAAAQAAJIAAAACAgAAgEACAAA=</HashCode>
       <FileName>Models\Warehouse.cs</FileName>
     </TypeIdentifier>
   </Class>
   <Class Name="Project1.Models.WarehouseItem">
-    <Position X="6.75" Y="2" Width="1.5" />
+    <Position X="6.5" Y="1.25" Width="1.5" />
     <TypeIdentifier>
-      <HashCode>AAAAIAAAAAAAAAABAABAAAAAAAAAAAAAAAAAAAAAAAA=</HashCode>
+      <HashCode>AAACIAAAAAAAAAAFAABAAAQAAIAAAAAAAAAgwAAAAAA=</HashCode>
       <FileName>Models\WarehouseItem.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Project1.Models.Employee">
+    <Position X="9" Y="1.25" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAIAAAAAAAAAAGAABAAAAAAIAAAAAAAAAAgAAAAAA=</HashCode>
+      <FileName>Models\Employee.cs</FileName>
     </TypeIdentifier>
   </Class>
   <Font Name="Segoe UI" Size="9" />

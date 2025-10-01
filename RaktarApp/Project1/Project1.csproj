@@ -37,6 +37,7 @@
     <None Include="UML\ClassDiagram1.cd" />
   </ItemGroup>
   <ItemGroup>
+    <Compile Include="Models\Employee.cs" />
     <Compile Include="Models\Warehouse.cs" />
     <Compile Include="Models\WarehouseItem.cs" />
   </ItemGroup>
